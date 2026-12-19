@@ -1,2 +1,3 @@
 # My-first-task
-add two lines
+I'm learning Git
+student of computer Engineering
